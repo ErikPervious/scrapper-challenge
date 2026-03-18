@@ -33,6 +33,7 @@ Para cada livro, coletar:
 
 ## Diferenciais (não obrigatórios)
 
+- Não utilizar código gerado por IA
 - Tratamento de erros (ex: falha na requisição)  
 - Código reutilizável  
 - Conversão/limpeza dos dados (ex: transformar preço em número)  
